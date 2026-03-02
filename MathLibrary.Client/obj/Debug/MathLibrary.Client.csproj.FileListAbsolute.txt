@@ -1,0 +1,11 @@
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary.Client\bin\Debug\MathLibrary.Client.exe.config
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary.Client\bin\Debug\MathLibrary.Client.exe
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary.Client\bin\Debug\MathLibrary.Client.pdb
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary.Client\bin\Debug\MathLibrary.dll
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary.Client\bin\Debug\MathLibrary.pdb
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary.Client\obj\Debug\MathLibrary.Client.csproj.AssemblyReference.cache
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary.Client\obj\Debug\MathLibrary.Client.csproj.CoreCompileInputs.cache
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary.Client\obj\Debug\MathLibr.9D6013DE.Up2Date
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary.Client\obj\Debug\MathLibrary.Client.exe
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary.Client\obj\Debug\MathLibrary.Client.pdb
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary.Client\obj\Debug\MathLibrary.Client.exe.config

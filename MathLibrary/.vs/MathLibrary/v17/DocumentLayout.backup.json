@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\msi_katana17\\source\\repos\\\u043F\u043712\\\u043F\u043712\\MathLibrary\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F6004E-475A-4693-8F39-96B2F9C2ED0D}|MathLibrary.csproj|c:\\users\\msi_katana17\\source\\repos\\\u043F\u043712\\\u043F\u043712\\mathlibrary\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2F6004E-475A-4693-8F39-96B2F9C2ED0D}|MathLibrary.csproj|solutionrelative:calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF34C9EF-4887-495B-8AF9-8627C63899FD}|..\\MathLibrary.Client\\MathLibrary.Client.csproj|c:\\users\\msi_katana17\\source\\repos\\\u043F\u043712\\\u043F\u043712\\mathlibrary.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{007a3a6b-b5b2-454d-a2bd-cf929f989be2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\msi_katana17\\source\\repos\\\u043F\u043712\\\u043F\u043712\\MathLibrary.Client\\Program.cs",
+              "RelativeDocumentMoniker": "..\\MathLibrary.Client\\Program.cs",
+              "ToolTip": "C:\\Users\\msi_katana17\\source\\repos\\\u043F\u043712\\\u043F\u043712\\MathLibrary.Client\\Program.cs",
+              "RelativeToolTip": "..\\MathLibrary.Client\\Program.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAYwFAAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:21:00.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "C:\\Users\\msi_katana17\\source\\repos\\\u043F\u043712\\\u043F\u043712\\MathLibrary\\Calculator.cs",
+              "RelativeDocumentMoniker": "Calculator.cs",
+              "ToolTip": "C:\\Users\\msi_katana17\\source\\repos\\\u043F\u043712\\\u043F\u043712\\MathLibrary\\Calculator.cs",
+              "RelativeToolTip": "Calculator.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAADwv34AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:17:09.84Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

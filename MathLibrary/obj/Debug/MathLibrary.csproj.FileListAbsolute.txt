@@ -1,0 +1,10 @@
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary\bin\Debug\MathLibrary.dll
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary\bin\Debug\MathLibrary.pdb
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary\bin\Debug\Microsoft.Analytics.Interfaces.dll
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary\bin\Debug\Microsoft.Analytics.Interfaces.Streaming.dll
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary\bin\Debug\Microsoft.Analytics.Types.dll
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary\obj\Debug\MathLibrary.csproj.AssemblyReference.cache
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary\obj\Debug\MathLibrary.csproj.CoreCompileInputs.cache
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary\obj\Debug\MathLibr.CBCFBE5D.Up2Date
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary\obj\Debug\MathLibrary.dll
+C:\Users\msi_katana17\source\repos\пз12\пз12\MathLibrary\obj\Debug\MathLibrary.pdb
